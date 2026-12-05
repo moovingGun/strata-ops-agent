@@ -1,0 +1,8 @@
+.env
+node_modules/
+.DS_Store
+.strata-state.json
+.strata-state.json.run
+dump-*.md
+input-*.json
+state.json
